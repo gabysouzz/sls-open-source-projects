@@ -122,6 +122,36 @@ Curated list of open source projects which are either created by [IBM Lab Servic
 -   **Description:**
     Ansible playbooks examples for the Ansible Collection - ibm.spectrum_virtualize.
 
+### KVM/Libvirt Automation for IBM Power9 (ppc64le)
+
+-   Lab Services contacts:
+    -   Gabrielly de Souza Lima <mailto:gabrielly.lima@embedded.ufcg.edu.br>
+-   Programming language: Ansible (YAML), Bash
+-   Platform: AlmaLinux 8.10, IBM Power9 (ppc64le), Ansible 2.9+
+-   Links:
+    -   [GitHub](https://github.com/llm-pt-ibm/kvm-power9-ansible)
+    -   [Blog](https://community.ibm.com/community/user/blogs/...)
+
+
+-   **Description:**
+    Ansible playbooks to automate the setup and operation of a KVM/Libvirt
+    virtualization environment on IBM Power9 servers (ppc64le). Covers
+    package installation, libvirt network configuration, disk permissions,
+    base image provisioning (AlmaLinux 8 ppc64le), VM lifecycle management,
+    and optional provisioning of pre-configured images with NVIDIA/CUDA
+    drivers and InstructLab 0.25.0. All plays are idempotent and run
+    locally on the Power9 host itself.
+
+-   **User story:**
+    The project originated from the need to provide isolated, reproducible
+    development environments for a shared IBM Power9 server used by a
+    research team at UFCG (Federal University of Campina Grande, Brazil),
+    in collaboration with IBM. Most virtualization guides target x86
+    architectures; adapting KVM/Libvirt workflows to ppc64le required
+    specific adjustments in image selection, disk permissions, and VM
+    creation parameters. The resulting playbooks were open-sourced to
+    reduce the barrier for other teams operating IBM Power hardware.
+    
 ### BaaSapi - GUI for Hyperledger Fabric Network
 
 -   Lab Services contacts:
